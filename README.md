@@ -1,49 +1,150 @@
-# ISS + News Intelligence Dashboard
+# 🛰️ ISS Dashboard
 
-This project is a React + Vite dashboard that includes:
+An interactive web dashboard that visualizes **International Space Station (ISS)** data in real time. The application combines live location tracking, interactive maps, and data visualization to provide an engaging way to monitor the ISS.
 
-- Live ISS tracking (auto-refresh every 15 seconds)
-- Interactive Leaflet map with trajectory (last 15 points)
-- ISS speed trend chart (last 30 readings, Haversine formula)
-- Nearest place lookup and people in space section
-- News dashboard (general + technology, total up to 10 articles)
-- Search, sort, refresh, localStorage caching (15 minutes)
-- Restricted AI chatbot powered by Hugging Face Mistral model
-- Light/Dark theme with persistence
-- Toast notifications, loading states, error handling, and retry actions
+🌐 **Live Demo:** https://end-sem-iss-dashboard.vercel.app/
 
-## Environment Variables
+---
 
-Create `.env` file:
+## 📖 Overview
+
+The ISS Dashboard is built using **React** and **Vite** with modern visualization libraries. It displays the current position of the International Space Station on an interactive map along with graphical insights, providing users with an intuitive interface to explore ISS-related information.
+
+---
+
+## ✨ Features
+
+- 🌍 Real-time ISS location visualization
+- 🗺️ Interactive world map using **Leaflet**
+- 📊 Data visualization with **Chart.js**
+- ⚡ Fast and responsive interface
+- 📱 Mobile-friendly responsive design
+- 🎨 Clean and modern UI
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| React 19 | Frontend Framework |
+| Vite | Build Tool |
+| Leaflet | Interactive Maps |
+| React Leaflet | React Integration for Leaflet |
+| Chart.js | Data Visualization |
+| React Chart.js 2 | React Charts |
+| ESLint | Code Quality |
+
+---
+
+## 📦 Installation
+
+Clone the repository
 
 ```bash
-VITE_NEWS_API_KEY=your_newsapi_key_here
-VITE_AI_TOKEN=your_huggingface_token_here
+git clone https://github.com/vanshgit1111/end-sem.git
 ```
 
-## Run Locally
+Move into the project directory
+
+```bash
+cd end-sem
+```
+
+Install dependencies
 
 ```bash
 npm install
+```
+
+Start the development server
+
+```bash
 npm run dev
 ```
 
-## Build
+The application will be available at
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🚀 Build for Production
 
 ```bash
 npm run build
 ```
 
-## Deploy (Vercel)
+Preview the production build
 
 ```bash
-npm i -g vercel
-vercel login
-vercel
-vercel --prod
+npm run preview
 ```
 
-Add env vars in Vercel project settings:
+---
 
-- `VITE_NEWS_API_KEY`
-- `VITE_AI_TOKEN`
+## 🌐 Live Deployment
+
+The project is deployed on **Vercel**.
+
+🔗 https://end-sem-iss-dashboard.vercel.app/
+
+---
+
+## 📂 Project Structure
+
+```
+end-sem/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── ...
+│
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## 🎯 Learning Objectives
+
+This project demonstrates:
+
+- React component architecture
+- Interactive map integration
+- Data visualization techniques
+- Responsive UI development
+- Modern frontend tooling with Vite
+
+---
+
+## 🔮 Future Improvements
+
+- 🔴 Live ISS API integration
+- 🛰️ Astronaut information
+- 🌤️ Weather below the ISS
+- 📈 Historical orbit visualization
+- 🌙 Day/Night Earth overlay
+- 🔔 ISS pass notifications
+- 🌐 Dark mode support
+
+---
+
+## 👨‍💻 Author
+
+**Vansh**
+
+GitHub: https://github.com/vanshgit1111
+
+---
+
+## 📜 License
+
+This project is developed for educational purposes as part of an End Semester Project.
